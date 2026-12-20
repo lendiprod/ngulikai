@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /silabus.html
+
+Sitemap: https://ngulikai.web.id/sitemap.xml

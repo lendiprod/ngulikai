@@ -1,0 +1,14 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Bukan bagian website (materi internal / file besar)
+AI_Trainer_Productivity/
+AI_for_Productivity_Trainer_AntiGravity_Master.md
+
+# File lama sebelum di-rename
+ngulikai website.html
+Silabus NgulikAI.html
